@@ -11,10 +11,11 @@ const TextLabelStyle = styled.label.attrs(({ htmlFor }) => {
   font-size: 2rem;
 `;
 
-const TextInputStyle = styled.input.attrs(({ id, type, placeholder }) => {
+const TextInputStyle = styled.input.attrs(({ id, type, name, placeholder }) => {
   return {
     id,
     type: type || 'text',
+    name: name || id,
     placeholder: placeholder || 'please enter value',
   };
 })`
@@ -65,5 +66,7 @@ const MainTextInput = React.forwardRef(
     );
   },
 );
+
+MainTextInput.displayName = 'MainSelect'; // Needed for build time.
 
 export default MainTextInput;

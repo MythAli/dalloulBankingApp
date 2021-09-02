@@ -147,7 +147,7 @@ const Nav = () => {
   return (
     <Fragment>
       <NavStyle dropDown={dropDown}>
-        <Link href='/'>
+        <Link href='/' passHref>
           <section className='image' onClick={dropDownHandler}>
             <Image
               src='/images/dalloulLogo.png'

@@ -74,4 +74,6 @@ const MainSelect = React.forwardRef(
   },
 );
 
+MainSelect.displayName='MainSelect' // Needed for build time.
+
 export default MainSelect;

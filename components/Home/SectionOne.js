@@ -100,7 +100,7 @@ const SectionOne = () => {
               First Step To Launch Your Future.
             </h1>
           </section>
-          <Link href='/sign-up'>
+          <Link href='/sign-up' passHref>
             <MainButton as='a'>{'Open Account >>>'}</MainButton>
           </Link>
         </div>
