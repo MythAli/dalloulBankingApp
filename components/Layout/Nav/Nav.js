@@ -137,7 +137,7 @@ const Nav = () => {
   };
 
   const NavButton = ({ path, children }) => (
-    <Link href={`/${path}`}>
+    <Link href={`/${path}`} passHref>
       <MainButton as='a' onClick={dropDownHandler}>
         {children}
       </MainButton>
