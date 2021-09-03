@@ -96,7 +96,7 @@ const SectionOne = () => {
         <div className='overlay-content'>
           <section className='deal'>
             <h1>
-              Enjoy $100 When You Open A Dalloul Checking Acccount. Take The
+              Enjoy $300 When You Open A Dalloul Checking Acccount. Take The
               First Step To Launch Your Future.
             </h1>
           </section>
