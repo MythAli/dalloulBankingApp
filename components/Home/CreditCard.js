@@ -132,12 +132,12 @@ const CreditCard = ({ className }) => {
           number='5555555555555555'
         />
         <section className='image'>
-          <Image
+          <img
             src='/images/dalloulLogoOpposite.png'
             alt='Dalloul Banking Logo'
             width='500'
             height='500'
-            quality='100'
+            // quality='100'
           />
         </section>
       </CreditCardStyle>
