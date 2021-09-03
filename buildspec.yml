@@ -1,5 +1,10 @@
 version: 0.2
 
+EncryptionKey: 
+  EncryptionKey
+Location: String
+Type: String
+
 cache:
   paths:
     - 'node_modules/**/*' # Cache `node_modules` for faster `yarn` or `npm i`
