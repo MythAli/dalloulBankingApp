@@ -14,4 +14,5 @@ phases:
       - npm run build
 artifacts:
   files:
-    - 'out/**/*'
+    - 'out/index.html'
+    - 'out/sign-in.html'
