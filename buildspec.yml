@@ -12,11 +12,6 @@ phases:
   build:
     commands:
       - npm run build
-  post_build:
-    commands:
-      - mv ./* test
-      - mv test/out/* ./
-      - rm -rf test
 artifacts:
   files:
-    - '**/*'
+    - 'out/**/*/*'
