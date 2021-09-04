@@ -50,7 +50,6 @@ const CreditCardStyle = styled.div`
     min-width: 8rem;
     border-radius: 100%;
     overflow: hidden;
-    cursor: pointer;
     margin: 0 auto;
 
     img {
