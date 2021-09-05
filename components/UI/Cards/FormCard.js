@@ -8,10 +8,10 @@ const FormCardSty = styled.div`
   border-radius: 1rem;
   background: ${({ theme }) => theme.colors.secondary};
 
-  h1 {
+  h2 {
     font-size: 3rem;
-    margin-bottom: 2rem;
     color: ${({ theme }) => theme.colors.primary};
+    margin-bottom: 3rem;
   }
 
   button {
@@ -21,13 +21,22 @@ const FormCardSty = styled.div`
   }
 `;
 
-const FormCard = ({ button, title, onFormSubmit, children, className }) => {
+const FormCard = ({
+  title,
+  onFormSubmit,
+  buttonProps,
+  children,
+  className,
+}) => {
+  const { buttonContent, buttonClassName } = buttonProps;
   return (
     <FormCardSty className={className}>
-      <h1>{title}</h1>
       <form onSubmit={onFormSubmit}>
+        <h2>{title}</h2>
         {children}
-        <MainButton opposite className='submit'>{button}</MainButton>
+        <MainButton opposite className={buttonClassName}>
+          {buttonContent}
+        </MainButton>
       </form>
     </FormCardSty>
   );

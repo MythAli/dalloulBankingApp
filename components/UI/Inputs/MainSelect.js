@@ -19,6 +19,7 @@ const SelectInputStyle = styled.select.attrs(({ id, name }) => {
   };
 })`
   display: block;
+  outline: none;
   padding: 0.5rem;
   border: 1px solid ${({ theme }) => theme.colors.primary};
   border-radius: 0.25rem;

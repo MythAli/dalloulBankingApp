@@ -30,7 +30,7 @@ const SignInFormStyle = styled(FormCard)`
         margin-top: 1rem;
       }
     }
-    button {
+    .submit {
       padding: 0.5rem 4rem;
     }
   }
@@ -72,7 +72,7 @@ const SignInForm = ({ className }) => {
     <SignInFormStyle
       css={className}
       title='Weclome'
-      button='Sign In'
+      buttonProps={{ buttonContent: 'Sign In', buttonClassName: 'submit' }}
       onFormSubmit={submitFormHandler}
     >
       <MainTextInput

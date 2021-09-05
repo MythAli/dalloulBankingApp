@@ -20,6 +20,7 @@ const TextInputStyle = styled.input.attrs(({ id, type, name, placeholder }) => {
   };
 })`
   display: block;
+  outline: none;
   padding: 0.5rem;
   border: 1px solid ${({ theme }) => theme.colors.primary};
   border-radius: 0.25rem;
