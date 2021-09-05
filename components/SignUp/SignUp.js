@@ -1,5 +1,6 @@
 import styled, { css } from 'styled-components';
 import SignUpForm from './SignUpForm';
+import Image from 'next/image';
 
 const SignUpStyle = styled.div`
   width: 100vw;
@@ -16,13 +17,13 @@ const SignUpStyle = styled.div`
 const SignUp = ({ children }) => {
   return (
     <SignUpStyle>
-      <img
+      <Image
         src='/images/signInPage.jpg'
         alt='Aerial View of City'
         width='1280'
         height='720'
-        // placeholder='blur'
-        // blurDataURL='/images/signInPage.jpg'
+        placeholder='blur'
+        blurDataURL='/images/signInPage.jpg'
       />
       <SignUpForm>{children}</SignUpForm>
     </SignUpStyle>

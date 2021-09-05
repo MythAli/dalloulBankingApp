@@ -5,8 +5,7 @@ import CreditCard from '../components/Home/CreditCard';
 
 const HomePageStyle = styled.div`
   .card {
-    /* margin: 6rem 0; */
-    /* margin-left: 38%; */
+    /* */
   }
 `;
 

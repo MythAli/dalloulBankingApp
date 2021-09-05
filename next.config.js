@@ -2,9 +2,9 @@ module.exports = {
   reactStrictMode: true,
 };
 
-module.exports = {
-  images: {
-    loader: 'imgix',
-    path: '',
-  },
-};
+// module.exports = {
+//   images: {
+//     loader: 'imgix',
+//     path: '',
+//   },
+// };

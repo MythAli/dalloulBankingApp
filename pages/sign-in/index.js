@@ -29,13 +29,13 @@ const SignInFormStyle = css`
 const SignInPage = () => {
   return (
     <SignInPageStyle>
-      <img
+      <Image
         src='/images/signInPage.jpg'
         alt='Aerial View of City'
         width='1280'
         height='720'
-        // placeholder='blur'
-        // blurDataURL='/images/signInPage.jpg'
+        placeholder='blur'
+        blurDataURL='/images/signInPage.jpg'
       />
       <SignInForm className={`${SignInFormStyle}`} />
     </SignInPageStyle>
