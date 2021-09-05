@@ -149,12 +149,12 @@ const Nav = () => {
       <NavStyle dropDown={dropDown}>
         <Link href='/' passHref>
           <section className='image' onClick={dropDownHandler}>
-            <Image
+            <img
               src='/images/dalloulLogo.png'
               alt='Dalloul Banking Logo'
               width='500'
               height='500'
-              quality='100'
+              // quality='100'
             />
           </section>
         </Link>

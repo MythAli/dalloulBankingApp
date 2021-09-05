@@ -17,13 +17,13 @@ const SignUpStyle = styled.div`
 const SignUp = ({ children }) => {
   return (
     <SignUpStyle>
-      <Image
+      <img
         src='/images/signInPage.jpg'
         alt='Aerial View of City'
         width='1280'
         height='720'
-        placeholder='blur'
-        blurDataURL='/images/signInPage.jpg'
+        // placeholder='blur'
+        // blurDataURL='/images/signInPage.jpg'
       />
       <SignUpForm>{children}</SignUpForm>
     </SignUpStyle>

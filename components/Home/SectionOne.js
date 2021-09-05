@@ -85,13 +85,13 @@ const SectionOne = () => {
   return (
     <SectionOneStyle>
       <div className='image'>
-        <Image
+        <img
           src='/images/homePageMain.jpg'
           alt='Aerial View of City'
           width='852'
           height='480'
-          placeholder='blur'
-          blurDataURL='/images/homePageMain.jpg'
+          // placeholder='blur'
+          // blurDataURL='/images/homePageMain.jpg'
         />
         <div className='overlay-content'>
           <section className='deal'>
