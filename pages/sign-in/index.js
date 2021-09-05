@@ -14,8 +14,10 @@ const SignInPageStyle = styled.div`
 `;
 
 const SignInFormStyle = css`
-  position: relative;
-  top: -45rem;
+  position: absolute;
+  top: 20rem;
+  left: 50%;
+  transform: translateX(-50%);
   width: 33rem;
   margin: auto;
 

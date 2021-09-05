@@ -25,8 +25,8 @@ const SectionOneStyle = styled.div`
       color: ${({ theme }) => theme.colors.primary};
       display: flex;
       align-items: center;
-      position: relative;
-      top: -28rem;
+      position: absolute;
+      top: 12rem;
 
       .deal {
         padding: 1rem;
@@ -50,7 +50,7 @@ const SectionOneStyle = styled.div`
         height: 70vh;
       }
       .overlay-content {
-        top: -35rem;
+        top: 9rem;
         flex-direction: column;
 
         .deal {
@@ -66,12 +66,12 @@ const SectionOneStyle = styled.div`
 
   @media (max-width: 600px) {
     .image {
-      height: 70vh;
+      height: 100vh;
       img {
-        height: 70vh;
+        height: 100vh;
       }
       .overlay-content {
-        top: -35rem;
+        top: 9rem;
 
         .deal {
           width: 100%;

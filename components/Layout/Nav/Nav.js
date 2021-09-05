@@ -93,7 +93,6 @@ const DropDownButton = styled.button`
   border-radius: 0.4rem;
   z-index: 100;
   cursor: pointer;
-  margin-left: 1rem;
 
   .bar1,
   .bar2,
