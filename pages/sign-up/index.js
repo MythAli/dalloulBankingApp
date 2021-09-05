@@ -1,10 +1,14 @@
 import { useRouter } from 'next/router';
+import { useEffect } from 'react';
 
 const SignUpPage = () => {
   const router = useRouter();
   const path = router.pathname;
 
-  router.push(`${path}/personal`);
+  useEffect(() => {
+    router.push(`${path}/personal`);
+  });
+
   return <></>;
 };
 
