@@ -20,4 +20,10 @@ const IdentificationPage = () => {
   );
 };
 
+export const getStaticProps = async () => {
+  return {
+    props: {},
+  };
+};
+
 export default IdentificationPage;

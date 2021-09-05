@@ -12,4 +12,10 @@ const SignUpPage = () => {
   return <></>;
 };
 
+export const getStaticProps = async () => {
+  return {
+    props: {},
+  };
+};
+
 export default SignUpPage;

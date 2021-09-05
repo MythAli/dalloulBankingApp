@@ -20,4 +20,10 @@ const PersonalPage = () => {
   );
 };
 
+export const getStaticProps = async () => {
+  return {
+    props: {},
+  };
+};
+
 export default PersonalPage;

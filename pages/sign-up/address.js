@@ -20,4 +20,10 @@ const AddressPage = () => {
   );
 };
 
+export const getStaticProps = async () => {
+  return {
+    props: {},
+  };
+};
+
 export default AddressPage;

@@ -9,4 +9,10 @@ const AccountPage = () => {
   );
 };
 
+export const getStaticProps = async () => {
+  return {
+    props: {},
+  };
+};
+
 export default AccountPage;
