@@ -63,11 +63,11 @@ const CreditCardStyle = styled.div`
     .rccs__card {
       margin: 6rem 0;
       position: relative; // fixing misalignment.
-      left: -2.5%; // fixing misalignment.
+      left: 6.5%; // fixing misalignment.
     }
     .rccs__card--front {
-      height: 12rem;
-      width: 19rem;
+      height: 9rem;
+      width: 15rem;
       .rccs__issuer {
         top: 10%;
         background-size: contain;

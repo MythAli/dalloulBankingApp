@@ -37,7 +37,7 @@ const SectionOneStyle = styled.div`
         border-radius: 0.4rem;
       }
 
-      button {
+      .button {
         padding-right: 1rem;
       }
     }
@@ -57,7 +57,7 @@ const SectionOneStyle = styled.div`
           width: 80%;
         }
 
-        button {
+        .button {
           margin-top: 1rem;
         }
       }
@@ -66,15 +66,21 @@ const SectionOneStyle = styled.div`
 
   @media (max-width: 600px) {
     .image {
-      height: 100vh;
+      height: 125vh;
       img {
-        height: 100vh;
+        height: 125vh;
       }
       .overlay-content {
         top: 9rem;
 
         .deal {
           width: 100%;
+        }
+
+        .button {
+          padding: 0.25rem 0.75rem;
+          margin-top: 1rem;
+          font-size: 75%;
         }
       }
     }
@@ -101,7 +107,9 @@ const SectionOne = () => {
             </h1>
           </section>
           <Link href='/sign-up' passHref>
-            <MainButton as='a'>{'Open Account >>>'}</MainButton>
+            <MainButton className='button' as='a'>
+              {'Open Account >>>'}
+            </MainButton>
           </Link>
         </div>
       </div>

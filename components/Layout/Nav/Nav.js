@@ -62,10 +62,10 @@ const NavStyle = styled.nav`
     ${({ dropDown }) =>
       dropDown
         ? css`
-            transform: translateY(0);
+            transform: translateY(0%);
           `
         : css`
-            transform: translateY(-51.5rem);
+            transform: translateY(-91%);
           `}
 
     .image {
@@ -169,7 +169,7 @@ const Nav = () => {
           <NavButton path='language'>Language</NavButton> {/* To be edited */}
           <NavButton path='help'>Help</NavButton>
         </section>
-        {size.width < 1100 && (
+        {size.width <= 1100 && (
           <DropDownButton onClick={dropDownHandler} dropDown={dropDown}>
             <div className='bar1'></div>
             <div className='bar2'></div>
