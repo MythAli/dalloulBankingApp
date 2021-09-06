@@ -66,7 +66,17 @@ const SignUpFormStyle = styled.div`
   }
 
   @media (max-width: 600px) {
-    //
+    .form-section {
+      .submit {
+        padding: 1rem 3rem;
+      }
+      .submit:before {
+        width: 12.5rem;
+        height: 7.5rem;
+        left: -2rem;
+        bottom: -1rem;
+      }
+    }
   }
 `;
 
