@@ -24,7 +24,7 @@ const SignInFormStyle = css`
   @media (max-width: 1100px) {
   }
   @media (max-width: 600px) {
-    width: 20rem;
+    width: 15rem;
   }
 `;
 

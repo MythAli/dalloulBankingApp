@@ -26,7 +26,7 @@ const SignInFormStyle = styled(FormCard)`
       flex-direction: column;
 
       .forgot-password {
-        margin-left: 2rem;
+        margin-left: 1rem;
         margin-top: 1rem;
       }
     }
@@ -38,13 +38,13 @@ const SignInFormStyle = styled(FormCard)`
 
 const inputStyle = css`
   @media (max-width: 600px) {
-    width: 15rem;
+    width: 10rem;
   }
 `;
 
 const checkBoxStyle = css`
   @media (max-width: 600px) {
-    left: 4rem;
+    left: 2rem;
   }
 `;
 

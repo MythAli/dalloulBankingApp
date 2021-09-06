@@ -58,13 +58,14 @@ const NavStyle = styled.nav`
 
   @media (max-width: 1100px) {
     flex-direction: column;
+    height: 100vh;
     ${({ dropDown }) =>
       dropDown
         ? css`
             transform: translateY(0);
           `
         : css`
-            transform: translateY(-28.5rem);
+            transform: translateY(-51.5rem);
           `}
 
     .image {
@@ -93,6 +94,7 @@ const DropDownButton = styled.button`
   border-radius: 0.4rem;
   z-index: 100;
   cursor: pointer;
+  margin-top: auto;
 
   .bar1,
   .bar2,
