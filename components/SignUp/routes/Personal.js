@@ -21,11 +21,6 @@ const Personal = ({ onNext }) => {
   const submitFormHandler = e => {
     e.preventDefault();
 
-    console.log(firstNameRef.current.value);
-    console.log(middleNameRef.current.value);
-    console.log(lastNameRef.current.value);
-    console.log(suffixRef.current.value);
-
     onNext();
   };
 

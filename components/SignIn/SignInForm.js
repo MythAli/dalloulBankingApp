@@ -62,10 +62,6 @@ const SignInForm = ({ className }) => {
 
   const submitFormHandler = e => {
     e.preventDefault();
-
-    console.log(emailRef.current.value);
-    console.log(passwordRef.current.value);
-    console.log(isChecked);
   };
 
   return (

@@ -19,12 +19,6 @@ const Account = ({ onNext }) => {
 
   const submitFormHandler = e => {
     e.preventDefault();
-
-    console.log(usernameRef.current.value);
-    console.log(passwordRef.current.value);
-    console.log(confirmPasswordRef.current.value);
-    console.log(emailRef.current.value);
-    console.log(phoneNumberRef.current.value);
   };
 
   return (

@@ -27,13 +27,6 @@ const Identification = ({ onNext }) => {
   const submitFormHandler = e => {
     e.preventDefault();
 
-    console.log(isUSCitizen);
-    console.log(birthDateRef.current.value);
-    console.log(sSNRef.current.value);
-    console.log(typeOfIdRef.current.value);
-    console.log(idNumberRef.current.value);
-    console.log(issuingStateRef.current.value);
-
     onNext();
   };
 

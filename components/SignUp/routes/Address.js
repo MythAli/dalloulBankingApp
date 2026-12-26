@@ -18,10 +18,6 @@ const Address = ({ onNext }) => {
   const submitFormHandler = e => {
     e.preventDefault();
 
-    console.log(streetAddressRef.current.value);
-    console.log(apptRef.current.value);
-    console.log(zipCodeRef.current.value);
-
     onNext();
   };
 
